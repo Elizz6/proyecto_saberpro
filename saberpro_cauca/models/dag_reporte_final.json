@@ -1,0 +1,39 @@
+{
+  "dag": "dag_saberpro_cauca",
+  "ejecucion": "2026-05-22T01:24:14.254059",
+  "proyecto": "Analítica Brechas Saber Pro Cauca 2018-2022",
+  "institucion": "Unicomfacauca",
+  "metricas_eda": {
+    "media_cauca": 139.9,
+    "media_nacional": 150.0,
+    "brecha_global": 10.1,
+    "pct_bajo_media": 67.8,
+    "total_registros": 20598,
+    "brechas_competencias": {
+      "Razonamiento": 10.1,
+      "Lectura": 7.43,
+      "Escritura": 12.56,
+      "Ingles": 9.56,
+      "Ciudadanas": 11.39
+    },
+    "comp_max_brecha": "Escritura",
+    "comp_min_brecha": "Lectura",
+    "n_municipios": 42,
+    "periodo_critico": 20184,
+    "timestamp": "2026-05-22T01:24:12.136780"
+  },
+  "evaluacion_stat": {
+    "n_pruebas": 6,
+    "n_significativas": 6,
+    "n_spearman_sig": 0,
+    "criterio_s2_cumplido": true,
+    "alpha": 0.05,
+    "timestamp": "2026-05-22T01:24:13.038216"
+  },
+  "cumplimiento": {
+    "tecnicos": "6/6",
+    "sustantivos": "5/5",
+    "global": "11/11"
+  },
+  "estado_pipeline": "EXITOSO"
+}

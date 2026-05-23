@@ -1,0 +1,150 @@
+{
+  "notebook": "04_modelado.ipynb",
+  "fecha": "2026-05-21 00:06:09.647422",
+  "alpha": 0.05,
+  "media_cauca": 139.9,
+  "media_nacional": 150.0,
+  "brecha_global": 10.1,
+  "normalidad": {
+    "dagostino": {
+      "K2": 121.5202,
+      "p": "4.09e-27"
+    },
+    "shapiro": {
+      "W": 0.995252,
+      "p": "1.02e-11"
+    },
+    "conclusion": "No normal — pruebas no parametricas justificadas"
+  },
+  "pruebas": [
+    {
+      "Prueba": "Kruskal-Wallis",
+      "Variable": "Etapa pandemica",
+      "Estadistico": 34.5646,
+      "p_value": "4.12e-09",
+      "eta2": 0.0018,
+      "Efecto": "Negligible",
+      "Significativa": "True"
+    },
+    {
+      "Prueba": "Kruskal-Wallis",
+      "Variable": "Estrato socioeconom.",
+      "Estadistico": 577.2654,
+      "p_value": "1.87e-121",
+      "eta2": 0.0299,
+      "Efecto": "Pequeno",
+      "Significativa": "True"
+    },
+    {
+      "Prueba": "Kruskal-Wallis",
+      "Variable": "Educacion del padre",
+      "Estadistico": 657.9318,
+      "p_value": "7.38e-139",
+      "eta2": 0.0459,
+      "Efecto": "Pequeno",
+      "Significativa": "True"
+    },
+    {
+      "Prueba": "Kruskal-Wallis",
+      "Variable": "Educacion de la madre",
+      "Estadistico": 651.6904,
+      "p_value": "1.64e-137",
+      "eta2": 0.0478,
+      "Efecto": "Pequeno",
+      "Significativa": "True"
+    },
+    {
+      "Prueba": "Kruskal-Wallis",
+      "Variable": "Horas de trabajo",
+      "Estadistico": 234.3672,
+      "p_value": "1.51e-49",
+      "eta2": 0.012,
+      "Efecto": "Pequeno",
+      "Significativa": "True"
+    },
+    {
+      "Prueba": "Mann-Whitney U",
+      "Variable": "Tipo de IES",
+      "Estadistico": 127544138.5,
+      "p_value": "2.51e-118",
+      "eta2": 0.131,
+      "Efecto": "Pequeno",
+      "Significativa": "True"
+    }
+  ],
+  "spearman_global": [
+    {
+      "Variable": "Estrato",
+      "rho Spearman": NaN,
+      "p-value": "nan",
+      "Sig.": "ns",
+      "Direccion": "Negativa"
+    },
+    {
+      "Variable": "Horas\nTrabajo",
+      "rho Spearman": NaN,
+      "p-value": "nan",
+      "Sig.": "ns",
+      "Direccion": "Negativa"
+    },
+    {
+      "Variable": "Educ.\nPadre",
+      "rho Spearman": NaN,
+      "p-value": "nan",
+      "Sig.": "ns",
+      "Direccion": "Negativa"
+    },
+    {
+      "Variable": "Educ.\nMadre",
+      "rho Spearman": NaN,
+      "p-value": "nan",
+      "Sig.": "ns",
+      "Direccion": "Negativa"
+    },
+    {
+      "Variable": "Razonamiento",
+      "rho Spearman": NaN,
+      "p-value": "nan",
+      "Sig.": "ns",
+      "Direccion": "Negativa"
+    },
+    {
+      "Variable": "Lectura",
+      "rho Spearman": NaN,
+      "p-value": "nan",
+      "Sig.": "ns",
+      "Direccion": "Negativa"
+    },
+    {
+      "Variable": "Escritura",
+      "rho Spearman": NaN,
+      "p-value": "nan",
+      "Sig.": "ns",
+      "Direccion": "Negativa"
+    },
+    {
+      "Variable": "Ingles",
+      "rho Spearman": NaN,
+      "p-value": "nan",
+      "Sig.": "ns",
+      "Direccion": "Negativa"
+    },
+    {
+      "Variable": "Ciudadanas",
+      "rho Spearman": NaN,
+      "p-value": "nan",
+      "Sig.": "ns",
+      "Direccion": "Negativa"
+    }
+  ],
+  "figuras": [
+    "04_verificacion_normalidad.png",
+    "04_kruskal_pandemia.png",
+    "04_kruskal_estrato.png",
+    "04_kruskal_educacion_padres.png",
+    "04_kruskal_horas_trabajo.png",
+    "04_mannwhitney_ies.png",
+    "04_matriz_correlacion_spearman.png",
+    "04_resumen_tamano_efecto.png"
+  ]
+}

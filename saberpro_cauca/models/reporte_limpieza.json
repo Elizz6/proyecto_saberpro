@@ -1,0 +1,17 @@
+{
+  "notebook": "02_limpieza.ipynb",
+  "fecha_ejecucion": "2026-05-20 19:25:17.293485",
+  "registros_entrada": 1217482,
+  "registros_salida": 20598,
+  "variables": 17,
+  "periodo_min": 20181,
+  "periodo_max": 20222,
+  "departamento": "CAUCA",
+  "media_global_cauca": 139.9,
+  "brecha_vs_nacional": 10.1,
+  "archivos_generados": [
+    "C:\\proyecto_saberpro\\saberpro_cauca\\data\\processed\\cauca_limpio.parquet",
+    "C:\\proyecto_saberpro\\saberpro_cauca\\data\\processed\\cauca_limpio.csv",
+    "C:\\proyecto_saberpro\\saberpro_cauca\\data\\processed\\cauca_powerbi.csv"
+  ]
+}

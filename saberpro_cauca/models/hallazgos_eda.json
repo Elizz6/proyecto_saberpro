@@ -1,0 +1,27 @@
+{
+  "media_cauca": 139.9,
+  "media_nacional": 150.0,
+  "brecha_global": 10.1,
+  "competencia_mayor_brecha": "Escritura",
+  "brecha_mayor_competencia": 12.56,
+  "competencia_menor_brecha": "Lectura",
+  "brecha_menor_competencia": 7.43,
+  "figuras_generadas": [
+    "03_distribucion_puntaje_global.png",
+    "03_tendencia_puntaje_global.png",
+    "03_brechas_por_competencia.png",
+    "03_histogramas_por_competencia.png",
+    "03_boxplot_competencias.png",
+    "03_tendencia_competencias.png",
+    "03_heatmap_competencia_periodo.png",
+    "03_estrato_distribucion_puntaje.png",
+    "03_heatmap_estrato_competencia.png",
+    "03_educacion_padres_puntaje.png",
+    "03_heatmap_educacion_padre.png",
+    "03_horas_trabajo_puntaje.png",
+    "03_horas_vs_estrato.png",
+    "03_tipo_ies_puntaje.png",
+    "03_top20_municipios_puntaje.png",
+    "03_panel_brechas.png"
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "notebook": "05_evaluacion.ipynb",
+  "fecha": "2026-05-21 00:11:27.574286",
+  "proyecto": "Analitica de Brechas Socioeconomicas Saber Pro Cauca 2018-2022",
+  "metodologia": "CRISP-DM Fase 5: Evaluacion de Resultados",
+  "metricas_eda": {
+    "media_cauca": 139.9,
+    "media_nacional": 150.0,
+    "brecha_global": 10.1,
+    "pct_bajo_media": 67.8,
+    "comp_max_brecha": "Escritura",
+    "brecha_max_comp": 12.56,
+    "comp_min_brecha": "Lectura",
+    "brecha_min_comp": 7.43,
+    "periodo_critico": 20184,
+    "puntaje_critico": 115.0,
+    "municipios_analizados": 42,
+    "municipios_sobre_media_nac": 0
+  },
+  "criterios": [
+    {
+      "ID": "T1",
+      "Tipo": "Tecnico",
+      "Descripcion": "Dataset completo cargado y procesado",
+      "Indicador": "20,598 registros Cauca 2018-2022 sin perdida",
+      "Cumplido": true
+    },
+    {
+      "ID": "T2",
+      "Tipo": "Tecnico",
+      "Descripcion": "Pipeline ETL documentado en NB02",
+      "Indicador": "Capa Plata generada: cauca_limpio.csv + parquet",
+      "Cumplido": true
+    },
+    {
+      "ID": "T3",
+      "Tipo": "Tecnico",
+      "Descripcion": "Calidad de datos auditada",
+      "Indicador": "Tabla de nulos y duplicados incluida en NB01",
+      "Cumplido": true
+    },
+    {
+      "ID": "T4",
+      "Tipo": "Tecnico",
+      "Descripcion": "Estadisticas descriptivas por variable",
+      "Indicador": "KPIs + 13 figuras generadas en NB03",
+      "Cumplido": true
+    },
+    {
+      "ID": "T5",
+      "Tipo": "Tecnico",
+      "Descripcion": "Pruebas no parametricas aplicadas",
+      "Indicador": "6 pruebas KW + Mann-Whitney en NB04",
+      "Cumplido": true
+    },
+    {
+      "ID": "T6",
+      "Tipo": "Tecnico",
+      "Descripcion": "Matriz Spearman calculada",
+      "Indicador": "Matriz multivariada (9 correlaciones) en NB04",
+      "Cumplido": true
+    },
+    {
+      "ID": "S1",
+      "Tipo": "Sustantivo",
+      "Descripcion": "Brecha Cauca vs Nacional cuantificada",
+      "Indicador": "Brecha: 10.1 pts en 10 semestres 2018-2022",
+      "Cumplido": true
+    },
+    {
+      "ID": "S2",
+      "Tipo": "Sustantivo",
+      "Descripcion": ">=3 variables con asociacion significativa",
+      "Indicador": "6 de 6 pruebas significativas (p<0.05)",
+      "Cumplido": true
+    },
+    {
+      "ID": "S3",
+      "Tipo": "Sustantivo",
+      "Descripcion": "Competencia con mayor brecha identificada",
+      "Indicador": "Escritura: 12.56 pts bajo la media",
+      "Cumplido": true
+    },
+    {
+      "ID": "S4",
+      "Tipo": "Sustantivo",
+      "Descripcion": "Municipios con mayor rezago identificados",
+      "Indicador": "Ranking de 42 municipios generado en NB03",
+      "Cumplido": true
+    },
+    {
+      "ID": "S5",
+      "Tipo": "Sustantivo",
+      "Descripcion": "Diferencia IES oficial vs privada evaluada",
+      "Indicador": "Mann-Whitney U aplicado en NB04 seccion 6",
+      "Cumplido": true
+    }
+  ],
+  "cumplimiento": {
+    "tecnicos": "6/6",
+    "sustantivos": "5/5",
+    "global": "11/11"
+  },
+  "pruebas_significativas": 6,
+  "conclusiones": {
+    "OE1 — Evolucion del Desempeno": [
+      "El Cauca registra un rezago historico de 10.10 pts frente a la media nacional (150 pts), situandose en 139.90 pts promedio.",
+      "La competencia \"Escritura\" es la dimension de mayor vulnerabilidad (12.56 pts bajo la media).",
+      "El periodo 20184 (pandemia) registro el minimo historico (115.00 pts), con diferencias estadisticamente significativas entre etapas.",
+      "La competencia \"Lectura\" representa la fortaleza relativa del departamento (7.43 pts de brecha)."
+    ],
+    "OE2 — Factores Socioeconomicos": [
+      "El estrato socioeconomico opera como condicionante del exito academico (Kruskal-Wallis, p<0.05): estratos 1 y 2 concentran sistematicamente los puntajes mas bajos.",
+      "Se valida empiricamente la Teoria del Capital Cultural de Bourdieu: mayor nivel educativo de los padres = mayor puntaje del estudiante (Spearman, p<0.05).",
+      "Las horas de trabajo semanal ejercen penalizacion inversa y significativa sobre el rendimiento academico (Kruskal-Wallis, p<0.05)."
+    ],
+    "OE3 — Institucion y Territorio": [
+      "Se confirma marcada heterogeneidad territorial en los 42 municipios del Cauca, con rango de variacion de 34.00 pts.",
+      "Solo 0 de 42 municipios alcanzan la media nacional (150 pts).",
+      "Las diferencias entre IES oficial y no oficial son estadisticamente significativas (Mann-Whitney U, p<0.05), reflejando brechas institucionales."
+    ]
+  },
+  "crisp_dm": {
+    "fase1_comprension_negocio": true,
+    "fase2_comprension_datos": true,
+    "fase3_preparacion_datos": true,
+    "fase4_modelamiento": true,
+    "fase5_evaluacion": true,
+    "fase6_deployment": false
+  },
+  "figuras": [
+    "05_evaluacion_oe1.png",
+    "05_evaluacion_oe2.png",
+    "05_dashboard_evaluacion.png"
+  ]
+}

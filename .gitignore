@@ -1,0 +1,33 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datos crudos (no se suben al repositorio por tamaño)
+data/raw/
+*.csv
+
+# Variables de entorno
+.env
+.env.local
+
+# MLflow
+mlruns/
+
+# Modelos grandes
+*.pkl
+*.joblib
+
+# Power BI
+*.pbix
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

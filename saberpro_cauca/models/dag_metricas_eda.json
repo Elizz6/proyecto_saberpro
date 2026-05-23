@@ -1,0 +1,19 @@
+{
+  "media_cauca": 139.9,
+  "media_nacional": 150.0,
+  "brecha_global": 10.1,
+  "pct_bajo_media": 67.8,
+  "total_registros": 20598,
+  "brechas_competencias": {
+    "Razonamiento": 10.1,
+    "Lectura": 7.43,
+    "Escritura": 12.56,
+    "Ingles": 9.56,
+    "Ciudadanas": 11.39
+  },
+  "comp_max_brecha": "Escritura",
+  "comp_min_brecha": "Lectura",
+  "n_municipios": 42,
+  "periodo_critico": 20184,
+  "timestamp": "2026-05-22T01:24:12.136780"
+}
